@@ -1,0 +1,5 @@
+{
+  "name": "Kanji Explorer",
+  "description": "An interactive Kanji dictionary that provides readings, an illustrative image, and example vocabulary with sentences for any given Kanji character. It uses AI to generate content and provides audio pronunciation for learning.",
+  "requestFramePermissions": []
+}
